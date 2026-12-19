@@ -54,6 +54,14 @@ The cleaned dataset contains no remaining missing values. The zero-charge treatm
 5. **Machine learning:** trained and evaluated original and class-weighted Logistic Regression pipelines.
 6. **Model comparison:** assessed the trade-off between identifying more churners and generating false positives.
 
+## Power BI Dashboard
+
+The interactive Power BI dashboard summarises customer volume, churn, monthly charges associated with churned customers, and churn rates across key customer segments.
+
+![Customer Churn Analysis Power BI Dashboard](dashboard/Customer_Churn_Analysis.png)
+
+The source Power BI file is available at `dashboard/Customer_Churn_Analysis.pbix`.
+
 ## Key Business Findings
 
 | Finding | Result |
@@ -109,7 +117,8 @@ Customer-Churn-Analysis/
 ├── sql/
 │   └── churn.sql
 ├── dashboard/
-│   └── Customer_Churn_Analysis.pbix
+│   ├── Customer_Churn_Analysis.pbix
+│   └── Customer_Churn_Analysis.png
 ├── models/
 │   ├── original_churn_model.pkl
 │   └── balanced_churn_model.pkl
